@@ -1,0 +1,19 @@
+# Local credentials
+config/local.php
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+
+# Dependencies
+vendor/
+node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE settings
+.vscode/
+.idea/
