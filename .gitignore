@@ -1,19 +1,30 @@
-# Local credentials
+
+# Private database configuration
 config/local.php
+
+# Environment variables
 .env
 .env.*
+!.env.example
 
-# Operating system files
+# macOS files
 .DS_Store
 
 # Dependencies
 vendor/
 node_modules/
 
-# Logs and temporary files
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files
 *.log
 *.tmp
 
-# IDE settings
-.vscode/
-.idea/
+# Database backups
+*.dump
+*.sql.gz
+
+# Screenshots
+docs/screenshots/
